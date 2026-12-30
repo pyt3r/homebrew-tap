@@ -3,8 +3,8 @@ class Stratvm < Formula
 
   desc "Boot and update a small lab of Vagrant VMs from one inventory file"
   homepage "https://github.com/pyt3r/stratvm"
-  url "https://files.pythonhosted.org/packages/96/b6/1c14ee3224323b2a837a9975cb8c37a0b5b136788df14995c5c6577718d2/vmboot-0.0.20261230000052.tar.gz"
-  sha256 "575f66a2f3c28709a4d6f5b05a4495ce5b21851066f3f1f803a369140907cd68"
+  url "https://files.pythonhosted.org/packages/23/72/ef6e8d17fce430bd26d122450dd8d871f18523ae1ae910623f02416221a2/stratvm-0.0.20261230034856.tar.gz"
+  sha256 "b0092d495e69f528204d40c6be0f50dac90b369393088e9c0d040d7f54aa1778"
   license "MIT"
 
   depends_on "python@3.13"
