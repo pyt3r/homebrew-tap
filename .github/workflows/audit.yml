@@ -20,6 +20,7 @@ jobs:
           HOMEBREW_NO_INSTALL_CLEANUP: "1"
         run: |
           brew tap pyt3r/tap "$GITHUB_WORKSPACE"
+          brew trust pyt3r/tap
           brew audit --strict pyt3r/tap/vmboot
           brew install --build-from-source pyt3r/tap/vmboot
           brew test pyt3r/tap/vmboot
